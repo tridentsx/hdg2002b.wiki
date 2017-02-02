@@ -1,4 +1,4 @@
 hdg2002b Hardware description
 
-[[Key Pad|Keypad]
+[[Front panel keys|Front Keys]
 
