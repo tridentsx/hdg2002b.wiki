@@ -21,8 +21,3 @@ I2C Protocol on J702 pins 7 (SDA) & 9 (SCL)
 
 Read  - Key ScanCode = 0x55 + (Keycode Byte)
 Write - LED State    = 0x55 + (LEDcode Byte)
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
