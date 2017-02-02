@@ -1,15 +1,10 @@
-##UART Connection
-Connect your TTL-UART next to USB connector
-From USB: unsoldered, UART-TX, UART-RX; GND; 3.3V(not needed)   
-Use your favorite terminal prog - use setting 115200Baud,8N1  
-![UART](../blob/master/doc/img/UART.jpg?raw=true "UART Connection")  
-
-
 ##HF Counter  
-####Components needed   
+####Components needed  
 BNC Jack  
 LMX5080  
 
+If U25 is not populated solder the LMX5080 in that position
+![U25](../blob/master/doc/img/HF_u25.JPG?raw=true "U25 Unpopulated")  
 
 ##Ethernet  
 ####Components needed    
