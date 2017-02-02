@@ -9,7 +9,7 @@ Use your favorite terminal prog - use setting 115200Baud,8N1
 ####Components needed   
 BNC Jack  
 LMX5080  
-![Alt attribute text Here](../blob/master/hdg2002b/doc/img/UART.jpg)
+
 
 ##Ethernet  
 ####Components needed    
