@@ -2,7 +2,7 @@
 Connect your TTL-UART next to USB connector
 From USB: unsoldered, UART-TX, UART-RX; GND; 3.3V(not needed)   
 Use your favorite terminal prog - use setting 115200Baud,8N1
-![UART](/doc/img/UART.jpg?raw=true "UART Connection")
+![UART](doc/img/UART.jpg?raw=true "UART Connection")
 
 ##HF Counter  
 ####Components needed   
