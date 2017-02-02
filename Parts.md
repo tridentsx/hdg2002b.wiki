@@ -1,4 +1,5 @@
 Designation | Description
+--- | ---
 J2 | RJ-45 Ethernet
 J3 | MicroSD slot
 J4 | BNC (10 MHz in, FPGA T8)
